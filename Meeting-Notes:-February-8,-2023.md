@@ -1,5 +1,5 @@
 Scribe: Fatiha
-* Previous weeks assignments:
+*Previous weeks assignments:
 - set up repository on Github done
 - set up project done 
 - put basic project description in readme in review - Michael 
@@ -7,7 +7,7 @@ Scribe: Fatiha
 - create stub software library in review - Cree
    - by next week should be either "in progress" or "done"
 
-* Ongoing tasks: 
+*Ongoing tasks: 
 - "In progress" for all new parts, want these "in review" by next meeting
   - Add "dummy" functions (that pass or return a constant value) to your library, to set up and use the basic functionality of this part.
   - Prepare instructions (including schematic, photo, screenshots) showing how to connect this part to a Pi and validate basic I/O.

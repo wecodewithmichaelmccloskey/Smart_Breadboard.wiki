@@ -21,16 +21,23 @@ Scribe: Fatiha
 *Application specific tests 
 - touchscreen
   - button size / touch area to get a consistent feedback 
+    - consider target audience, screen real estate, if touchscreen is a good application or use physical buttons
   - text size, readability 
   - color scheme / text vs background contrast 
-  - text and button format on screen - scrolling through text / button options 
+  - text and button format on screen 
+  - scrolling through text / button options 
+    - maybe forward and back button 
   - sleep / shutdown mode
 - Current sensor
   - detect current flow 
+     - current sensor is connected to true ground and breadboard ground, will always be measuring current
   - input vs. output voltage - accuracy  
+    - use "practice" circuits to see if expected current compare with DMM measurments
 - LED matrix 
   - maximum number of LEDs to be connected at once 
   - LEDs control individually and/or altogether 
+    - charlie plexing 
+    - grid of LEDs 
   - transition between colors for RGB LEDS
 
 *Put current project board screen shot in project folder 

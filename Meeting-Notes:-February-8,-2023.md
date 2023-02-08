@@ -1,4 +1,5 @@
 Scribe: Fatiha
+
 *Previous weeks assignments:
 - set up repository on Github done
 - set up project done 

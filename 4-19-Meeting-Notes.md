@@ -1,0 +1,4 @@
+- Worked on Application layer for in-hand product (Michael)
+- One demo circuit card done (Cree) -- working on the other
+- Physical design of product being reviewed (Cree)
+- Worked on Website Wireframe (Fatiha) 
